@@ -1,0 +1,4 @@
+.matplotlib/
+__pycache__/
+*.pyc
+CV-Assignment-01/
